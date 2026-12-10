@@ -1,4 +1,4 @@
-# Inventory Manufacturing Analytics
+# Inventory, procurement & manufacturing analytics
 
 Stock coverage (CARE), stock norms, procurement, yield and packaging-loss analytics
 
